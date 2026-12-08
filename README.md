@@ -57,6 +57,14 @@ I'm pursuing a degree in Computer Science at Universidade Vila Velha (UVV), comb
 ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=white)
 
+
+### AI & Automation
+
+![OpenAI](https://img.shields.io/badge/OpenAI-161B22?style=for-the-badge&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-161B22?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
+
+
 ## Projects & Ventures
 
 | Project | Description | Status |
