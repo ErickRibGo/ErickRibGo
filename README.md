@@ -1,48 +1,90 @@
-<h1 align="center">Olá, eu sou o Erick! 👋</h1>
 
-<p align="center">
-  🎓 Ciência da Computação • 💻 Software, Automação e IA • 📍 Vila Velha, ES
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/erick-ribeiro-515992228/">LinkedIn</a> •
-  <a href="mailto:erickribeirogon@gmail.com">E-mail</a>
-</p>
+# Erick Ribeiro
 
----
+**Software Developer · AI & Automation · Entrepreneur**
 
-## 🚀 Sobre mim
+Building digital solutions for real business problems.
 
-Desenvolvedor em formação, focado em transformar problemas de negócios em soluções digitais escaláveis.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erick-ribeiro-dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ErickRibGo)
 
-Atualmente estudo e construo projetos com **desenvolvimento Full Stack, automação de processos, inteligência artificial e produtos SaaS B2B**.
-
-* 🧠 Estudando: TypeScript, Python, APIs, bancos de dados e IA aplicada.
-* ⚙️ Interesse: automações, dashboards, integrações e produtos digitais.
-* 🎯 Objetivo: construir softwares que gerem impacto real para empresas.
+</div>
 
 ---
 
-## 🛠️ Tecnologias
+## About Me
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+I'm a software developer and entrepreneur based in Brazil, focused on building digital products, web applications and technology-driven business solutions.
+
+Currently working at **Mineral Trade**, contributing to the development and evolution of a B2B marketplace for the mining industry.
+
+I'm pursuing a degree in Computer Science at Universidade Vila Velha (UVV), combining software development, business strategy and innovation to create meaningful digital solutions.
+
+- Software development and engineering
+- Artificial intelligence and process automation
+- API development and system integrations
+- B2B platforms and SaaS products
+- Technology, entrepreneurship and innovation
+
+## Technology Stack
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![REST API](https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge)
+
+### Database
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Prisma](https://img.shields.io/badge/Prisma-161B22?style=for-the-badge&logo=prisma&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge)
+
+### Infrastructure & Development Tools
+
+![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=white)
+
+## Projects & Ventures
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **[Mineral Trade](https://mineraltrade.com)** | B2B digital marketplace connecting businesses in the mining industry. | Active |
+| **TradePassport** | Technology venture exploring digital solutions for international trade. | In development |
+
+## Areas of Interest
+
+- Full Stack Development
+- Software Architecture
+- Artificial Intelligence
+- Business Process Automation
+- Digital Products & SaaS
+- Entrepreneurship & Startups
+
+## Professional Opportunities
+
+Open to professional connections, strategic partnerships and collaborative technology projects.
+
+Let's connect and build something meaningful.
 
 ---
 
-## 📊 GitHub Stats
+<div align="center">
 
-<p align="center">
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ErickRibGo&theme=tokyo-night&hide_border=true" 
-    alt="Gráfico de atividade no GitHub"
-  />
-</p>
+**Technology. Business. Innovation.**
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/erick-ribeiro-dev/)
+
+</div>
