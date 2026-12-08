@@ -42,7 +42,7 @@ I'm pursuing a degree in Computer Science at Universidade Vila Velha (UVV), comb
 
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
-![REST API](https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge)
+![REST API](https://img.shields.io/static/v1?label=&message=REST%20API&color=161B22&style=for-the-badge&logo=postman&logoColor=FF6C37)
 
 ### Database
 
